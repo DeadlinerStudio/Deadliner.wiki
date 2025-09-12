@@ -9,6 +9,8 @@
    - **关闭**：不使用 WebDAV，同步功能停用。
    - **开启**：显示详细配置选项。
 
+<img src="https://github.com/user-attachments/assets/77fbece3-463c-42b9-beec-699198da926c" alt="开启WebDAV" width="25%">
+
 ---
 
 ## 2. 填写 WebDAV 配置
@@ -50,7 +52,21 @@
 
 ---
 
-## 4. 文件结构
+## 4. 设置自动同步
+
+设置好WebDAV，启动第一次同步后，可以设置自动同步。滑动到WebDAV设置页面最底端，点击同步设置，弹出窗口。
+
+<img src="https://github.com/user-attachments/assets/5e79b13e-06b6-442c-b9e0-2908b96eff30" alt="同步设置" width="25%">
+
+在弹出的窗口中，你可以设置同步的时机、同步的频次。请按需设置以保证同步功能及时且不会对你的使用产生影响。设置完成后，**请点击“保存”退出**。
+
+<img src="https://github.com/user-attachments/assets/46568e18-4fe4-4634-ba41-dec2736ebb4e" alt="同步设置弹出1" width="25%">
+
+<img src="https://github.com/user-attachments/assets/cafea4df-b783-4a67-9324-c205459e99fb" alt="同步设置弹出2" width="25%">
+
+---
+
+## 5. 文件结构
 
 同步成功后，云端会出现以下文件夹和文件：
 
