@@ -17,12 +17,16 @@ Deadliner 预设支持以下 AI 提供商：
 请登录 AI 提供商的账号并充值获得 API Key。下面以 DeepSeek 为例：
 
 - 使用浏览器前往[DeepSeek开放平台](https://platform.deepseek.com)
+
 - 注册或登录DeepSeek账号
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/156c4342-d46e-4aa9-a9b5-ad81b2608651" />
+
 - 点击“去充值”充入一定量的额度(推荐普通用户充值10元最低额度，可以使用较长时间)
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/b0222cdb-9b65-4baf-a761-af4c0f272575" />
+
 - 点击“API keys”页面，并点击“创建API key”
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/31197a52-c257-4dd9-b89b-0cc7b458ce62" />
+
 - 输入API key名称(名称任意)，并点击创建。复制屏幕上显示的 **sk-** 开头的文字(即API key)，并将其妥善保存。
 
 ### 2.2 配置 Deadliner AI API key
