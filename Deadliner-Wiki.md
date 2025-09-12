@@ -1,5 +1,3 @@
-# Deadliner Wiki
-
 Deadliner 是一款专注于任务管理与效率提升的 Android 应用。它提供简洁直观的界面与强大的功能，包括任务提醒、日程规划、云端同步（WebDAV）、AI 智能辅助以及通知推送等，帮助用户高效管理日常工作与学习。
 
 Deadliner is an Android app designed for task management and productivity. It offers a clean and intuitive interface with powerful features, including task reminders, scheduling, cloud sync (WebDAV), AI-powered assistance, and notification services, helping users efficiently manage daily work and study.
